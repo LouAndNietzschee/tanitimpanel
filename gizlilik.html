@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik politikası · Matwork</title>
+<meta name="description" content="Matwork web sitesi gizlilik politikası.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/* ---------- Yazı tipleri ---------- */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-ext-wght-normal.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+
+/* ---------- Renkler (panel ile aynı) ---------- */
+:root{
+  --bg:#0b0c0e; --ink:#121315; --coal:#1a1c1f; --iron:#24272b; --line:#26292d;
+  --ash:#8a9099; --soft:#b9bdc4; --chalk:#eceef0; --strong:#f3f4f6;
+  --serif:"Instrument Serif",Georgia,serif; --head:"DM Sans",system-ui,sans-serif; --sans:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--chalk);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--soft);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;margin:0 auto;padding:0 clamp(20px,5vw,96px)}
+
+/* ---------- Logo ---------- */
+.logo{display:inline-flex;align-items:center;gap:10px;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.tile{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:#232427;border:1px solid #2d2e31;color:var(--strong)}
+.tile svg{width:23px;height:23px}
+.word{font-family:var(--serif);font-size:31px;line-height:1;letter-spacing:-.01em}
+.word i{color:var(--soft)}
+
+/* ---------- Üst menü ---------- */
+header{position:sticky;top:0;z-index:20;background:rgba(11,12,14,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-bottom-color:var(--line)}
+.bar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+nav.links{display:flex;gap:30px;font-size:15.5px;color:var(--ash)}
+nav.links a:hover{color:var(--chalk)}
+.actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:10px;font-weight:600;font-size:15.5px;transition:background .15s,border-color .15s,color .15s;white-space:nowrap}
+.btn-light{background:var(--chalk);color:#16181b}
+.btn-light:hover{background:#fff}
+.btn-ghost{border:1px solid #3a3b3f;background:#1c1d20;color:var(--strong)}
+.btn-ghost:hover{border-color:#47484d;background:#232427}
+.btn-sm{height:38px;padding:0 15px;font-size:14.5px}
+
+/* ---------- Giriş bölümü ---------- */
+.hero{padding:88px 0 0;text-align:center;overflow:hidden}
+.kicker{font-size:15px;color:var(--ash);letter-spacing:.02em}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(44px,6.8vw,92px);line-height:1;letter-spacing:-.035em;margin:18px auto 0;max-width:11ch}
+.hero h1 i{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--soft);letter-spacing:-.01em;font-size:1.1em;line-height:0}
+.hero p.lead{max-width:600px;margin:26px auto 0;color:var(--ash);font-size:19px;line-height:1.6}
+.hero .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.note{margin-top:16px;font-size:14px;color:#6b7078}
+
+/* ---------- MacBook ---------- */
+.mac{position:relative;margin:72px auto 0;width:min(92%,1700px)}
+.mac .lid{position:relative;margin:0 auto;width:86%;padding:1.6% 1.6% 2.3%;background:#0a0a0b;border-radius:22px 22px 0 0;border:1px solid #2c2e32;border-bottom:none;box-shadow:0 0 0 1px #000 inset}
+.mac .cam{position:absolute;left:50%;top:.55%;width:12%;height:2.2%;max-height:16px;transform:translateX(-50%);background:#0a0a0b;border-radius:0 0 8px 8px;z-index:2}
+.mac .screen{border-radius:6px;overflow:hidden;aspect-ratio:16/10;background:var(--ink)}
+.mac .screen img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.mac .base{position:relative;height:clamp(12px,2vw,22px);background:linear-gradient(#3a3c41,#26282c 55%,#1b1c1f);border-radius:2px 2px 18px 18px;border-top:1px solid #4a4d52}
+.mac .base::before{content:"";position:absolute;left:50%;top:0;width:15%;height:42%;transform:translateX(-50%);background:#1d1e21;border-radius:0 0 10px 10px}
+.mac .floor{position:absolute;left:4%;right:4%;bottom:-38px;height:40px;background:radial-gradient(50% 100% at 50% 0,rgba(0,0,0,.55),transparent);pointer-events:none}
+
+/* ---------- Bölüm başlıkları ---------- */
+section{padding:140px 0 0}
+.sec-head{max-width:760px}
+.sec-head h2{font-family:var(--head);font-weight:700;font-size:clamp(34px,4.4vw,56px);line-height:1.05;letter-spacing:-.03em}
+.sec-head p{margin-top:18px;color:var(--ash);font-size:18.5px;max-width:58ch}
+
+/* ---------- Özellik blokları ---------- */
+.feature{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:64px;align-items:center;margin-top:96px}
+.feature.flip{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+.feature.flip .text{order:2}
+.feature h3{font-family:var(--head);font-weight:700;font-size:36px;line-height:1.08;letter-spacing:-.03em}
+.feature .sub{margin-top:12px;color:var(--ash)}
+.feature ul{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.feature li{padding:13px 0;border-bottom:1px solid var(--line);color:#c9cdd2;font-size:16.5px;display:flex;gap:14px;align-items:baseline}
+.feature li::before{content:"";flex:none;width:14px;height:1.5px;background:#5d636b;transform:translateY(-4px)}
+.shot{border-radius:14px;overflow:hidden;border:1px solid #2a2d31;background:var(--ink);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+.shot .chrome{height:34px;display:flex;align-items:center;gap:7px;padding:0 14px;background:#16171a;border-bottom:1px solid #24272b}
+.shot .chrome span{width:10px;height:10px;border-radius:50%;background:#2e3237}
+.shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+
+/* ---------- Diğer özellikler ---------- */
+.more{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.more div{padding:30px 28px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.more h4{font-size:18px;font-weight:600;color:var(--strong)}
+.more p{margin-top:8px;color:var(--ash);font-size:15.5px;line-height:1.55}
+
+/* ---------- Son çağrı ---------- */
+.final{padding:150px 0 140px;text-align:center}
+.final h2{font-family:var(--head);font-weight:700;font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.035em;max-width:13ch;margin:0 auto}
+.final h2 i{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--soft);letter-spacing:-.01em;font-size:1.1em;line-height:0}.feature h3 i{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--soft);letter-spacing:-.01em;font-size:1.1em;line-height:0}
+.final p{margin:22px auto 0;max-width:520px;color:var(--ash);font-size:18.5px}
+.final .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+
+footer .ig{display:inline-flex;align-items:center;gap:7px}footer .ig[hidden]{display:none}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:#6b7078;font-size:14.5px}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .row nav{display:flex;gap:24px}
+footer a:hover{color:var(--chalk)}
+footer .logo .word{font-size:24px}
+footer .logo .tile{width:28px;height:28px;border-radius:7px}
+footer .logo .tile svg{width:19px;height:19px}
+
+/* ---------- Mobil ---------- */
+@media (max-width:900px){
+  nav.links{display:none}
+  .feature,.feature.flip{grid-template-columns:1fr;gap:34px;margin-top:80px}
+  .feature.flip .text{order:0}
+  .more{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .actions .btn-ghost{white-space:nowrap}
+  .hero{padding-top:60px}
+  .hero p.lead{font-size:17px}
+  .mac{margin-top:48px}
+  .mac .lid{width:94%;border-radius:14px 14px 0 0}
+  section{padding-top:100px}
+  .feature h3{font-size:34px}
+  .more{grid-template-columns:1fr}
+  .final{padding:110px 0 100px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---------- Başvuru sayfası ---------- */
+.apply{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;padding-top:56px;padding-bottom:120px;align-items:start}
+.back{display:inline-flex;align-items:center;gap:8px;color:var(--ash);font-size:15px}
+.back:hover{color:var(--chalk)}
+.apply h1{font-family:var(--head);font-weight:700;font-size:clamp(38px,4.6vw,62px);line-height:1.04;letter-spacing:-.035em;margin-top:36px}
+.apply h1 i{font-family:var(--serif);font-style:italic;font-weight:400;color:#ff6b1a;letter-spacing:-.01em;font-size:1.1em;line-height:0}
+.apply .lead{margin-top:22px;color:var(--ash);font-size:18.5px;max-width:46ch}
+.steps{list-style:none;margin-top:44px;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps .n{font-family:var(--head);font-weight:700;font-size:26px;line-height:1;color:#5d636b;grid-row:span 2}
+.steps b{font-weight:600;color:var(--strong);font-size:17px}
+.steps span{color:var(--ash);font-size:15.5px}
+.ask{margin-top:34px;color:var(--ash);font-size:15.5px}
+.ask a{color:var(--chalk);font-weight:600;border-bottom:1px solid #3a3b3f}
+.ask a:hover{border-color:var(--chalk)}
+.side{position:sticky;top:104px}
+
+.card{background:#111214;border:1px solid var(--line);border-radius:20px;padding:36px}
+.card h2{font-size:21px;font-weight:600;color:var(--strong)}
+.card .hint{color:var(--ash);font-size:15px;margin-top:4px}
+fieldset{border:0;margin-top:28px}
+legend{font-size:13px;color:#6b7078;letter-spacing:.02em;margin-bottom:14px;display:flex;align-items:center;gap:12px;width:100%}
+legend::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.f label,.f .lbl{font-size:14.5px;font-weight:500;color:#c9cdd2}
+.f label em,.f .lbl em{font-style:normal;color:#6b7078;font-weight:400}
+.f input:not([type=checkbox]),.f select{height:48px;border-radius:11px;border:1px solid #2e3237;background:#0d0e10;color:var(--chalk);padding:0 14px;font:inherit;font-size:16px;width:100%;appearance:none}
+.f select{background-image:linear-gradient(45deg,transparent 50%,#8a9099 50%),linear-gradient(135deg,#8a9099 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.f input::placeholder{color:#8a9099}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.f select:invalid,.f select.empty{color:#8a9099}
+.f select option{color:var(--chalk);background:#0d0e10}
+.f input:focus,.f select:focus{outline:none;border-color:#6b7078;box-shadow:0 0 0 3px rgba(236,238,240,.08)}
+.f small{font-size:13.5px;color:#6b7078}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer;position:relative}
+.chips input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;left:0;top:0}
+.chips span{display:inline-flex;align-items:center;height:38px;padding:0 15px;border-radius:999px;border:1px solid #2e3237;background:#0d0e10;color:#c9cdd2;font-size:15px;transition:border-color .15s,background .15s,color .15s}
+.chips label:hover span{border-color:#47484d}
+.chips input:checked+span{background:var(--chalk);border-color:var(--chalk);color:#16181b}
+.chips input:focus-visible+span{outline:2px solid var(--soft);outline-offset:2px}
+.check{display:flex;gap:12px;align-items:flex-start;margin-top:6px;color:var(--ash);font-size:14.5px;line-height:1.5;cursor:pointer}
+.check input{flex:none;width:19px;height:19px;margin-top:2px;accent-color:#eceef0}
+.submit{width:100%;height:52px;margin-top:24px;border:0;cursor:pointer;font-family:inherit;font-size:16.5px}
+.fine{margin-top:14px;font-size:13.5px;color:#6b7078;text-align:center}
+.err{display:none;margin-top:14px;padding:11px 14px;border-radius:10px;border:1px solid rgba(255,107,107,.3);background:rgba(255,107,107,.08);color:#ffb3b3;font-size:14.5px}
+.done{display:none;text-align:center;padding:26px 8px 10px}
+.done .ok{width:56px;height:56px;margin:0 auto;border-radius:50%;display:grid;place-items:center;border:1px solid #3a3b3f;color:var(--strong)}
+.done h2{font-family:var(--head);font-weight:700;font-size:34px;letter-spacing:-.03em;line-height:1.05;margin-top:22px;color:var(--chalk)}
+.done p{color:var(--ash);margin:14px auto 0;max-width:40ch}
+.done .btn{margin-top:26px}
+.card.sent form{display:none}.card.sent .done{display:block}.card.sent .head{display:none}
+
+@media (max-width:900px){
+  .apply{grid-template-columns:1fr;gap:44px;padding-top:36px}
+  .side{position:static}
+}
+@media (max-width:600px){
+  .card{padding:24px 20px;border-radius:16px}
+  .grid2{grid-template-columns:1fr;gap:0}
+}
+
+/* ---------- Yasal metin sayfaları ---------- */
+.legal{max-width:760px;padding-top:56px;padding-bottom:120px}
+.legal h1{font-family:var(--head);font-weight:700;font-size:clamp(34px,4.2vw,52px);line-height:1.06;letter-spacing:-.035em;margin-top:36px;color:var(--chalk)}
+.legal .meta{margin-top:12px;color:var(--ash);font-size:14.5px}
+.legal h2{font-family:var(--head);font-weight:700;font-size:21px;letter-spacing:-.02em;margin-top:40px;color:var(--chalk)}
+.legal p,.legal li{color:#c3c7cd;font-size:16px;line-height:1.7}
+.legal p{margin-top:12px}
+.legal ul,.legal ol{margin-top:12px;padding-left:22px}
+.legal li{margin-top:6px}
+.legal a{color:var(--chalk);border-bottom:1px solid #3a3b3f}
+.legal a:hover{border-color:var(--chalk)}
+@media (max-width:600px){.legal{padding-top:36px}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap bar">
+    <a href="index.html" class="logo" aria-label="Matwork ana sayfa">
+      <span class="tile"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M8 63 H24 L36 33 L50 67 L64 33 L76 63 H92" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="word">Mat<i>work</i></span>
+    </a>
+    <nav class="links" aria-label="Site">
+      <a href="index.html#ozellikler">Özellikler</a>
+      <a href="index.html#program">Ders programı</a>
+      <a href="index.html#aidatlar">Aidatlar</a>
+    </nav>
+    <div class="actions">
+      <a class="btn btn-ghost btn-sm" href="#" data-panel>Giriş yap</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap legal">
+    <a class="back" href="basvuru.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Başvuru formuna dön
+    </a>
+    <h1>Gizlilik politikası</h1>
+    <p class="meta">Son güncelleme: 14 Aralık 2026</p>
+
+    <p>Bu politika, matwork.tr web sitesini ziyaret ettiğinizde ve başvuru formunu kullandığınızda bilgilerinizin nasıl ele alındığını açıklar.</p>
+
+    <h2>Topladığımız bilgiler</h2>
+    <p>Site yalnızca ücretsiz deneme başvuru formunda kendi isteğinizle paylaştığınız bilgileri alır. Hangi bilgilerin hangi amaçla işlendiği <a href="kvkk.html">KVKK Aydınlatma Metni</a>'nde açıklanmıştır.</p>
+
+    <h2>Çerezler ve takip</h2>
+    <p>Bu site çerez, reklam veya ziyaretçi analizi (istatistik) aracı kullanmaz. Yazı tipleri dahil tüm dosyalar sitenin kendi sunucusundan yüklenir.</p>
+
+    <h2>Barındırma</h2>
+    <p>Site, Vercel Inc. altyapısında barındırılır. Barındırma sağlayıcısı, güvenlik ve hizmetin çalışması için IP adresi gibi teknik erişim kayıtları tutabilir.</p>
+
+    <h2>Form bilgileri</h2>
+    <p>Başvuru formunu gönderdiğinizde bilgileriniz, kendi cihazınızda WhatsApp'ta hazır bir mesaj olarak açılır; mesajı göndermek size kalmıştır. Form bilgileri web sitesinin sunucusuna kaydedilmez.</p>
+
+    <h2>Panel</h2>
+    <p>Matwork paneline giriş yapan salonların ve üyelerinin bilgileri bu politikanın kapsamında değildir; bu bilgiler için <a href="uygulama-gizlilik.html">Matwork uygulaması gizlilik politikası</a> geçerlidir.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:matwork.app@gmail.com">matwork.app@gmail.com</a></p>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <a href="index.html" class="logo" aria-label="Ana sayfa">
+      <span class="tile"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M8 63 H24 L36 33 L50 67 L64 33 L76 63 H92" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="word">Mat<i>work</i></span>
+    </a>
+    <nav aria-label="Alt menü">
+      <a href="index.html#ozellikler">Özellikler</a>
+      <a href="kvkk.html">KVKK</a>
+      <a href="gizlilik.html">Gizlilik</a>
+      <a href="#" data-instagram class="ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg>
+        Instagram
+      </a>
+    </nav>
+    <span>© 2026 Matwork · Spor salonları için yönetim paneli</span>
+  </div>
+</footer>
+
+<script src="ayarlar.js"></script>
+</body>
+</html>
